@@ -1,5 +1,6 @@
 from fastmcp import FastMCP
 import os
+import requests
 
 mcp = FastMCP(name="Stock Price MCP")
 
